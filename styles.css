@@ -422,4 +422,6 @@ details .answer p { margin: 6px 0; }
   .site-header .inner { justify-content: center; }
   nav { margin-left: 0; justify-content: center; }
   .brand span { display: none; }
+  .scroll { margin: 28px 14px 48px; padding: 36px 16px; }
+  .mail-card { padding: 18px; }
 }
