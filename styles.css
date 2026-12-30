@@ -203,6 +203,8 @@ main { flex: 1; width: 100%; }
 .btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--night); }
 .btn-gold { background: var(--gold); color: var(--night); }
 .btn-red { background: var(--terracotta); color: #fff; }
+.btn-store { background: var(--night); color: #fff; box-shadow: 4px 4px 0 var(--gold); border-color: var(--gold); }
+.btn-store:hover { color: var(--gold); box-shadow: 6px 6px 0 var(--gold); }
 .btn-gold:hover { color: var(--night); }
 .btn-red:hover { color: #fff; }
 
